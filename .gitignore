@@ -1,0 +1,11 @@
+.ruff_cache/
+.DS_Store
+.vscode
+.env
+static
+media
+logs
+dump
+node_modules
+.cache/
+*.json.cache

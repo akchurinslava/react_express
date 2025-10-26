@@ -1,0 +1,14 @@
+.ruff_cache/
+.DS_Store
+.vscode
+.env
+static
+media
+logs
+dump
+node_modules
+.cache/
+npm-debug.log
+Dockerfile.dev
+docker-compose.yml
+*.json.cache

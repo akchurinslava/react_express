@@ -1,0 +1,15 @@
+services:
+    todo_app:
+        container_name: todo_app_dev
+        build:
+            context: ./todo_app
+            dockerfile: ../Dockerfile.dev
+        ports:
+            - '3000:3000'
+        volumes:
+            - ./todo_app:/app
+            - /app/node_modules
+        environment:
+            - CHOKIDAR_USEPOLLING=true
+        stdin_open: true
+        tty: true
